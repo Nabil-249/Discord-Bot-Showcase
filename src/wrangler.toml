@@ -1,0 +1,5 @@
+name = "honestly-discord-verification-bot"
+compatibility_flags = [ "nodejs_compat" ]
+compatibility_date = "2024-09-23"
+
+kv_namespaces = [{ binding = "DB", id = "42c2f695874d4ac7938ca2efdd96cc6b", preview_id = "42c2f695874d4ac7938ca2efdd96cc6b" }]

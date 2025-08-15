@@ -1,0 +1,40 @@
+{
+  "version": "1.0.0",
+  "main": "src/index.ts",
+  "name": "honestly-discord-verification-bot",
+  "homepage": "https://github.com/Nabil-249/Honestly-Discord-Bots#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Nabil-249/Honestly-Discord-Bots.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Nabil-249/Honestly-Discord-Bots/issues"
+  },
+  "scripts": {
+    "clean": "rimraf dist",
+    "compile": "npm run clean && tsc",
+    "deploy": "wrangler deploy --minify ./src/index.ts",
+    "lint": "eslint ./src",
+    "lint-fix": "eslint ./src --fix",
+    "nuke": "rimraf node_modules"
+  },
+  "dependencies": {
+    "@discordjs/builders": "^1.9.0",
+    "@discordjs/rest": "^2.4.0",
+    "@sapphire/snowflake": "^3.5.5",
+    "cloudflare-kv-adapter": "git+https://github.com/Nabil-249/Cloudflare-KV-Adapter.git#main",
+    "discord-api-types": "^0.37.111",
+    "discord-http-client": "git+https://github.com/Nabil-249/Discord-HTTP-Client.git#main",
+    "discord-interactions": "^4.1.0",
+    "hono": "^4.6.13",
+    "wrangler": "^4.26.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250731.0",
+    "@types/node": "^22.10.2",
+    "eslint-plugin-prettier": "^5.2.1",
+    "rimraf": "^6.0.1",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0"
+  }
+}
